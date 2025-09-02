@@ -5,30 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Enechukwu Tochi Anthony | Portfolio</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 </head>
 <body>
+  <!-- Dark Mode Toggle -->
+  <button id="darkModeToggle">🌙</button>
+
   <!-- Navigation -->
   <header class="topbar">
     <div class="brand">
       <a href="#hero">Enechukwu Tochi Anthony</a>
       <span class="tagline">Portfolio | Developer & Designer</span>
     </div>
-    <nav class="nav">
-      <a href="#hero">Home</a>
-      <a href="#aboutme">About Me</a>
-      <a href="#objective">Objective</a>
-      <a href="#education">Education</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Tech Skills</a>
-      <a href="#softskills">Soft Skills</a>
-      <a href="#interests">Interests</a>
-      <a href="#availability">Availability</a>
-      <a href="#referees">Referees</a>
-    </nav>
+<nav class="nav">
+  <a href="#hero" title="Home"><i class="fas fa-home"></i><span> Home</span></a>
+  <a href="#aboutme" title="About Me"><i class="fas fa-user"></i><span> About Me</span></a>
+  <a href="#objective" title="Objective"><i class="fas fa-bullseye"></i><span> Objective</span></a>
+  <a href="#education" title="Education"><i class="fas fa-graduation-cap"></i><span> Education</span></a>
+  <a href="#certifications" title="Certifications"><i class="fas fa-certificate"></i><span> Certs</span></a>
+  <a href="#experience" title="Experience"><i class="fas fa-briefcase"></i><span> Experience</span></a>
+  <a href="#skills" title="Tech Skills"><i class="fas fa-code"></i><span> Skills</span></a>
+  <a href="#softskills" title="Soft Skills"><i class="fas fa-users"></i><span> Soft</span></a>
+  <a href="#interests" title="Interests"><i class="fas fa-heart"></i><span> Interests</span></a>
+  <a href="#availability" title="Availability"><i class="fas fa-calendar-check"></i><span> Availability</span></a>
+  <a href="#referees" title="Referees"><i class="fas fa-id-badge"></i><span> Referees</span></a>
+  <a href="#projects" title="Projects"><i class="fas fa-folder-open"></i><span> Projects</span></a>
+
+</nav>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Hero Section (Parallax) -->
   <section id="hero" class="hero">
     <div class="hero-text">
       <h1>Hi, I’m Enechukwu Tochi Anthony 👋</h1>
@@ -67,7 +74,7 @@
   <section id="certifications" class="container">
     <h2>Certifications & Courses</h2>
     <div class="certificate-gallery">
-      <div class="certificate">
+      <div class="certificate card">
         <a href="cisco-cert.jpg" target="_blank">
           <img src="cisco-cert.jpg" alt="Cisco Networking Certificate">
         </a>
@@ -80,7 +87,7 @@
   <section id="experience" class="container">
     <h2>Work Experience</h2>
 
-    <div class="exp">
+    <div class="exp card">
       <h3>Infofit Software Solution, Haryana, India</h3>
       <p><em>Software Development Intern | 2025</em></p>
       <ul>
@@ -91,7 +98,7 @@
       </ul>
     </div>
 
-    <div class="exp">
+    <div class="exp card">
       <h3>SA-Jobs, Ota, Ogun State</h3>
       <p><em>Social Media Intern | 2020</em></p>
       <ul>
@@ -102,7 +109,7 @@
       </ul>
     </div>
 
-    <div class="exp">
+    <div class="exp card">
       <h3>Tsidkenu Global Computers, Sango Ota, Ogun State</h3>
       <p><em>Freelance Computer Technician | 2017</em></p>
       <ul>
@@ -113,14 +120,25 @@
     </div>
   </section>
 
-  <!-- Tech Skills -->
+  <!-- Tech Skills (Animated Bars) -->
   <section id="skills" class="container">
     <h2>Technical Skills</h2>
-    <ul>
-      <li>Python, Flask, HTML, CSS, JavaScript</li>
-      <li>PostgreSQL, AWS S3</li>
-      <li>Graphic Design (Figma, Photoshop)</li>
-    </ul>
+    <div class="skill">
+      <p>Python</p>
+      <div class="bar"><div class="fill" data-percent="90"></div></div>
+    </div>
+    <div class="skill">
+      <p>Flask</p>
+      <div class="bar"><div class="fill" data-percent="80"></div></div>
+    </div>
+    <div class="skill">
+      <p>HTML/CSS/JS</p>
+      <div class="bar"><div class="fill" data-percent="85"></div></div>
+    </div>
+    <div class="skill">
+      <p>PostgreSQL</p>
+      <div class="bar"><div class="fill" data-percent="75"></div></div>
+    </div>
   </section>
 
   <!-- Soft Skills -->
@@ -150,10 +168,60 @@
     <h2>Referees</h2>
     <p>Available on request.</p>
   </section>
+  <section id="projects" class="projects">
+  <h2>🚀 Projects</h2>
+
+  <div class="project-card">
+    <h3>Personal Portfolio Website</h3>
+    <p>A responsive portfolio site built with HTML, CSS, and JavaScript, hosted on AWS S3.</p>
+    <a href="https://github.com/highness-dev/Tochi_Portfolio.git" target="_blank" class="btn">
+      <i class="fab fa-github"></i> View on GitHub
+    </a>
+  </div>
+
+  <div class="project-card">
+    <h3>Flask Student App</h3>
+    <p>Student Portal – Flask Web Application A lightweight and secure Student Portal built with Python (Flask) and PostgreSQL. This web app allows students to register, log in, and access a personalized dashboard. It includes basic authentication, session management, and styled frontend pages.</p>
+    <a href="https://github.com/highness-dev/Student-Portal.git" target="_blank" class="btn">
+      <i class="fab fa-github"></i> View on GitHub
+    </a>
+  </div>
+
+  <div class="project-card">
+    <h3>Automobile Dealership Website</h3>
+    <p>A dealership site with car details, gallery, and test drive booking features.</p>
+    <a href="https://github.com/highness-dev/Highness_Autos.git" target="_blank" class="btn">
+      <i class="fab fa-github"></i> View on GitHub
+    </a>
+  </div>
+
+  <div class="project-card">
+    <h3>Campus Connect</h3>
+    <p>CampusConnect is a full-stack student portal with login, registration, and dashboard features using Flask.</p>
+    <a href="https://github.com/highness-dev/CampusConnect.git" target="_blank" class="btn">
+      <i class="fab fa-github"></i> View on GitHub
+    </a>
+  </div>
+
+    <div class="project-card">
+    <h3>Live Clock</h3>
+    <p>Simple Python Tkinter application displaying a live digital clock with date, featuring a background image and a dark mode toggle. Built with Pillow for image handling and designed for easy customization.</p>
+    <a href="https://github.com/highness-dev/Live_Clock.py.git" target="_blank" class="btn">
+      <i class="fab fa-github"></i> View on GitHub
+    </a>
+  </div>
+</section>
+
 
   <!-- Footer -->
   <footer class="footer">
     <p>© 2025 Enechukwu Tochi Anthony. All rights reserved.</p>
   </footer>
+
+  <!-- Back to Top -->
+  <a href="#hero" class="back-to-top">⬆️</a>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
 </body>
 </html>
